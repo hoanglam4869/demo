@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">demo</string>
+
+    <string-array name="difficulty_array">
+        <item>Beginner</item>
+        <item>Intermediate</item>
+        <item>Advanced</item>
+        <item>Expert</item>
+    </string-array>
+</resources>
